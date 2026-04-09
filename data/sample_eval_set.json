@@ -1,0 +1,18 @@
+[
+  {
+    "question": "What is ELSER and how does it differ from dense embeddings?",
+    "ground_truth": "ELSER (Elastic Learned Sparse EncodeR) is a retrieval model trained by Elastic that generates sparse vector representations. Unlike dense embeddings which produce fixed-size vectors, ELSER produces weighted token expansions where each dimension corresponds to a vocabulary token, enabling better out-of-domain generalization without fine-tuning."
+  },
+  {
+    "question": "What is Reciprocal Rank Fusion and why is it used in hybrid search?",
+    "ground_truth": "Reciprocal Rank Fusion (RRF) is a rank aggregation method that combines results from multiple retrieval systems by summing the reciprocal ranks of each document across the systems. It is used in hybrid search because it provides a robust way to merge BM25, sparse, and dense retrieval results without requiring score normalization."
+  },
+  {
+    "question": "How does a cross-encoder re-ranker differ from a bi-encoder?",
+    "ground_truth": "A cross-encoder processes a query and passage jointly in a single forward pass, producing a relevance score, making it more accurate but slower. A bi-encoder encodes query and passage independently into fixed vectors and uses similarity for ranking, making it fast enough for retrieval over large corpora but less precise."
+  },
+  {
+    "question": "What chunking strategy is best for question-answering tasks?",
+    "ground_truth": "Sentence-boundary chunking generally outperforms fixed-size chunking for Q&A because it preserves semantic units, preventing key facts from being split across chunks. Semantic chunking using embedding similarity can further improve quality by grouping topically related sentences."
+  }
+]

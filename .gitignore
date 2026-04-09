@@ -1,0 +1,13 @@
+.env
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+*.log
+eval_results.json
+data/sample_docs/*
+!data/sample_docs/.gitkeep
+notebooks/.ipynb_checkpoints/
